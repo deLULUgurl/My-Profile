@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #faf8f9;
+      color: #5a2a2a;
+    }
+
+    h1 {
+  font-size: 70px;
+  font-weight: bold;
+  text-transform: lowercase;
+  background: linear-gradient(90deg, #ff9ec4, #e29699, #f8dae4);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+    p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+  </style>
+  <style>
+    a {
+      color: black;
+      text-decoration: none;
+      margin: 0 5px;
+
+    }
+    a:hover {
+      color:gray;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Alisya Farhania</h1>
+  <p id="age"></p>
+
+  <script>
+    // masukkan tanggal lahir (format: tahun, bulan-1, tanggal)
+    const birthDate = new Date(2011, 12, 21); // contoh: 10 Maret 2009
+
+    function updateAge() {
+      const now = new Date();
+      const ageInMilliseconds = now - birthDate;
+      const ageInYears = ageInMilliseconds / (1000 * 60 * 60 * 24 * 365.25);
+      document.getElementById("age").textContent = "I am " + ageInYears.toFixed(9) + " years";
+    }
+
+    setInterval(updateAge, 50); // update tiap 0.05 detik
+    updateAge(); // tampilkan saat halaman dibuka
+  </script>
+
+  <a href="https://www.instagram.com/alisyaf.s/" target="_blank">
+    Instagram
+  </a>
+    <a href="https://github.com/deLULUgurl" target="_blank">
+      Github
+    </a>
+    <a href="https://cacaameow.carrd.co/" target="_blank">
+      About me
+    </a>
+  <pre><big>
+    Hello, my name is Alisya Farhania, iam a junior high school student. I love science and coding.
+this website and other website that i make was my platform to learn coding. I always forgot where my glasses is,
+that's why my nearsighted and cylindrical increased lol</big>
+  </pre>
+  <link rel="stylesheet" href="index21.css">
+  <h2>Recent Project:</h2>
+  <div class="photo-container">
+    <iframe
+      width="360"
+      height="200"
+      src="Images/Knight_game.png"
+      title="Knight Game"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+      <iframe
+        width="360"
+        height="200"
+        src="Images/Croptails_game.png"
+        frameborder="0"
+        allowfullscreen>
+        </iframe>
+        <h2>Project</h2>
+        <h3>1. Simple Game</h3>
+        <p>
+          <i>August 2025 - September 2025</i>
+        </p>
+  </div>
+</body>
+</html>
